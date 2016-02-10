@@ -14,3 +14,8 @@ This jar should be referred for further processing.
 
 twitter.avsc:- Schema file.
 test_converted13.csv :- Csv file.
+
+
+Command to Execute AvroToText jar is as below:-
+
+/usr/local/hadoop/bin/hadoop jar beyond-text-all.jar hdfs:///twitter.avsc file:///home/nikita/Desktop/outp_4/part* file:///home/edureka/Desktop/op_41
